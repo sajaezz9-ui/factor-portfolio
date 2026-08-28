@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factor | Creative Technologist & Front-End Developer</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar / Sub-Header -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-envelope"></i> factor.dev@example.com</span>
+                <span><i class="fa-solid fa-clock"></i> متاحة للمشاريع المستقلة والجديدة</span>
+            </div>
+            <div class="social-links">
+                <a href="#" title="Mostaql"><i class="fa-solid fa-briefcase"></i></a>
+                <a href="#" title="Khamsat"><i class="fa-solid fa-store"></i></a>
+                <a href="#" title="Github"><i class="fa-brands fa-github"></i></a>
+                <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+   <header class="main-header">
+    <div class="container header-container">
+        <a href="#" class="logo">
+            <span class="logo-icon">F</span>
+            <span class="logo-text">FACTOR<span class="logo-dot">.</span></span>
+        </a>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#services">خدماتي</a></li>
+                <li><a href="#portfolio">أعمالي</a></li>
+                <li><a href="#process">خطوات العمل</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#contact" class="btn btn-primary">لنبدأ العمل معاً <i class="fa-solid fa-paper-plane"></i></a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="container hero-container">
+        <div class="hero-text">
+            <span class="badge">مبتكرة تجارب رقمية وواجهات مستخدم</span>
+            <h1 class="hero-title">
+                أصمّم وأبرمج واجهات تُبهر الزوار <span class="text-accent">وتدبّ فيها الحياة</span> 💡
+            </h1>
+            <p class="hero-description">
+                أجمع بين منطق البرمجة النظيف (Front-End) ولمسات التصميم الجذابة (UI/UX) مع الأنيميشن والهندسة الصوتية، لأحول أفكارك إلى منتجات رقمية فريدة.
+            </p>
+            <div class="hero-actions-wrapper">
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn btn-primary">معرض الأعمال <i class="fa-solid fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-play"></i> فيديو تعريفي</a>
+                </div>
+                <div class="hero-note">
+                    <span>لنبني شيئاً استثنائياً معاً!</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="profile-glow-wrapper">
+                <img src="صورتي.png" alt="Factor Profile" class="hero-profile-img">
+                <div class="experience-badge">
+                    <span class="exp-num">+4</span>
+                    <span class="exp-text">سنوات من الشغف والإبداع</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Services / Packages Section -->
+    <section class="services-section" id="services" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-delay="100">
+                <span class="sub-title">ماذا نقدم</span>
+                <h2>خدمات متكاملة تصنع الفارق</h2>
+            </div>
+
+            <!-- Swiper Container -->
+            <div class="swiper services-swiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    
+                    <!-- Card 1: UI/UX -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <h3>تصميم الواجهات UI/UX</h3>
+                            <p>بناء واجهات مستخدم متكاملة، رحلات مستخدم سلسة، وأنظمة تصميم تفاعلية قابلة للتطوير باستخدام Figma.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Front-End -->
+                    <div class="swiper-slide">
+                        <div class="service-card featured">
+                            <div class="card-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3>تطوير الواجهات Front-End</h3>
+                            <p>تحويل التصاميم إلى أكواد نظيفة وسريعة التصفح باستعمال HTML5, CSS3, JS و Flask مع استجابة كاملة.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: 2D/3D Animation -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <h3>الرسوم المتحركة 2D & 3D</h3>
+                            <p>صناعة مشاهد متحركة، بناء هيكلية الشخصيات (Rigging)، ومزامنة الشفاه والحركات عبر Blender و Moho.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Audio Engineering -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="card-icon">
+                                <i class="fas fa-wave-square"></i>
+                            </div>
+                            <h3>الهندسة الصوتية</h3>
+                            <p>تسجيل ومعالجة المؤثرات الصوتية (Foley)، تنقية الصوت، ومكساج متعدد المسارات باستخدام Adobe Audition.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- أزرار التنقل النقاط والأرقام -->
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Featured Portfolio Section -->
+<section id="portfolio" class="portfolio-section" data-aos="fade-up" data-aos-duration="1000">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up" data-aos-delay="100">
+            <span class="sub-title">معرض الأعمال</span>
+            <h2>نماذج من أحدث المشروعات</h2>
+        </div>
+
+        <div class="portfolio-grid">
+            
+            <!-- Project Item 1 (Image 1 - UI Kit) -->
+            <div class="portfolio-card" data-aos="flip-left" data-aos-delay="200">
+                <div class="portfolio-img">
+                    <img src="واجهة المدرس الاميرية.jpg" alt="Glassmorphism UI Kit">
+                </div>
+                <div class="portfolio-info">
+                    <span class="category">تصميم واجهات / UI UX</span>
+                    <h3>مجموعة عناصر النظام الزجاجي</h3>
+                    <a href="#" class="project-link">عرض التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+
+            <!-- Project Item 2 (Image 3 - Landing Page Green) -->
+            <div class="portfolio-card" data-aos="flip-left" data-aos-delay="300">
+                <div class="portfolio-img">
+                    <img src="login.jpg" alt="Landing Page with Animated Female Character">
+                </div>
+                <div class="portfolio-info">
+                    <span class="category">صفحة هبوط / Front End</span>
+                    <h3>منصة "إبداع" التعليمية للمستقلين</h3>
+                    <a href="#" class="project-link">عرض التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+
+            <!-- Project Item 3 (Image 2 - Duplicate of UI Kit - Can be replaced later) -->
+            <div class="portfolio-card" data-aos="flip-left" data-aos-delay="400">
+                <div class="portfolio-img">
+                    <img src="Speed Monitor.gif" alt="Glassmorphism Components">
+                </div>
+                <div class="portfolio-info">
+                    <span class="category">تصميم واجهات / UI UX</span>
+                    <h3>تصميم بطاقات تفاعلية مستقبلية</h3>
+                    <a href="#" class="project-link">عرض التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+
+            <!-- Project Item 4 (Image 4 - IT Landing Page Blue) -->
+            <div class="portfolio-card" data-aos="flip-left" data-aos-delay="500">
+                <div class="portfolio-img">
+                    <img src="M4Vq8ubCz3.png" alt="Corporate IT Solutions Landing Page">
+                </div>
+                <div class="portfolio-info">
+                    <span class="category">تطوير واجهات / Front End</span>
+                    <h3>منصة Tanda للحلول البرمجية</h3>
+                    <a href="#" class="project-link">عرض التفاصيل <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Contact & Footer Section -->
+   <section id="contact" class="contact-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>تواصل معي</h2>
+            <p>هل لديك مشروع أو فكرة تريد تحويلها إلى واقع؟ لا تتردد في مراسلتي!</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <!-- معلومات التواصل والخريطة -->
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>sajaezz74@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>الموقع</h3>
+                        <p>فلسطين - غزة</p>
+                    </div>
+                </div>
+
+                <!-- تضمين خريطة جوجل التفاعلية -->
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108920.78768783637!2d34.4073385!3d31.5016951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14fd7f054e542611%3A0x7d681283e390ec96!2sGaza!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; border-radius: 12px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- نموذج إرسال الرسائل -->
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="الاسم الكامل" required>
+                    <input type="email" placeholder="البريد الإلكتروني" required>
+                </div>
+                <input type="text" placeholder="موضوع الرسالة" required>
+                <textarea rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                <button type="submit" class="btn btn-primary">إرسال الرسالة <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- Scripts Link Order -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
